@@ -1,0 +1,18 @@
+# Ignore everything by default
+*
+
+# Whitelist directories (must whitelist parent dirs to access children)
+!*/
+
+# Whitelist Go source files
+!*.go
+!go.mod
+!go.sum
+
+# Whitelist common documentation and config files
+!README.md
+!LICENSE
+!.gitignore
+
+# Explicitly ignore binaries
+togols
