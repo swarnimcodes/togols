@@ -9,6 +9,9 @@
 !go.mod
 !go.sum
 
+# Whitelist Makefile
+!Makefile
+
 # Whitelist common documentation and config files
 !README.md
 !LICENSE
